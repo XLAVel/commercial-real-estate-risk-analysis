@@ -1,0 +1,13 @@
+property_id,property_name,property_type,city,year_built,leasable_sf,market_rent_sf,appraised_value,loan_balance,loan_rate,annual_debt_service,loan_maturity_year
+P01,Alder Point Offices,Office,Denver,2016,118000,31,30800000,16000000,0.0585,1132700,2027
+P02,Beacon Street Tower,Office,Denver,1987,164000,27,18300000,11300000,0.061,821700,2033
+P03,Canyon Creek Plaza,Retail,Lakewood,2009,86000,24,25000000,13800000,0.0595,987500,2028
+P04,Dover Business Park,Office,Aurora,1994,97000,22,6200000,3700000,0.0585,261900,2031
+P05,Eastgate Marketplace,Retail,Aurora,2004,132000,21,31300000,17500000,0.0555,1199000,2032
+P06,Foothills Medical Center,Office,Boulder,2018,74000,36,25900000,13000000,0.0615,950400,2033
+P07,Grandview Shops,Retail,Fort Collins,2013,58000,26,19800000,10700000,0.0515,701100,2032
+P08,Harvest Square,Retail,Greeley,1998,104000,17,14700000,8500000,0.0605,614800,2033
+P09,Ironworks Lofts Offices,Office,Denver,2008,69000,33,17400000,9600000,0.0565,665000,2032
+P10,Juniper Crossing,Retail,Colorado Springs,2011,121000,20,28300000,15600000,0.0595,1116300,2030
+P11,Keystone Corporate Center,Office,Colorado Springs,2001,142000,24,16700000,9700000,0.063,720500,2029
+P12,Larkspur Village,Retail,Boulder,2015,47000,34,22500000,11200000,0.055,763100,2028

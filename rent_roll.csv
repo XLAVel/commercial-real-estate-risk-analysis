@@ -1,0 +1,193 @@
+property_id,suite,suite_sf,tenant,industry,lease_type,lease_start,lease_end,base_rent_sf,recovery_sf
+P01,105,26000,Meadow Law,Legal,Full service,2022-08-01,2032-07-31,26.75,0.82
+P01,110,2200,Clearwater Wealth Partners,Finance,Full service,2022-04-01,2029-03-31,31.97,1.62
+P01,115,2200,Westbrook Wealth Partners,Finance,Full service,2023-01-01,2029-12-31,32.23,1.54
+P01,120,4800,Pinecrest Engineering,Engineering,Full service,2026-06-01,2031-05-31,30.29,1.3
+P01,125,10700,Riverbend Insurance,Insurance,Full service,2023-01-01,2027-12-31,33.77,1.37
+P01,130,2500,Copper Software,Technology,Full service,2025-10-01,2030-09-30,33.82,1.27
+P01,135,6100,Ember Media,Marketing,Full service,2026-05-01,2031-04-30,32.04,1.03
+P01,140,8800,Prairie Engineering,Engineering,Full service,2019-07-01,2029-06-30,31.77,0.93
+P01,205,5800,Aspen Software,Technology,Full service,2024-05-01,2027-04-30,32.31,1.12
+P01,210,2600,Clearwater Engineering,Engineering,Full service,2025-01-01,2033-12-31,32.5,0.98
+P01,215,10500,Ember Insurance,Insurance,Full service,2022-04-01,2027-03-31,31.76,0.6
+P01,220,7700,Granite Wealth Partners,Finance,Full service,2023-06-01,2028-05-31,33.85,0.75
+P01,225,11700,Summit Wealth Partners,Finance,Full service,2025-01-01,2031-12-31,31.73,1.39
+P01,230,3700,Pinecrest Wealth Partners,Finance,Full service,2023-10-01,2030-09-30,31.55,1.35
+P01,235,4400,Fairview Wealth Partners,Finance,Full service,2026-01-01,2030-12-31,32.73,0.61
+P01,240,8300,Vacant,,,,,,
+P02,105,62300,Nova Law,Legal,Full service,2012-11-01,2027-10-31,22.53,1.29
+P02,110,8600,Vacant,,,,,,
+P02,115,2300,Highline Media,Marketing,Full service,2023-06-01,2030-05-31,24.93,0.96
+P02,120,8700,Meadow Health Group,Healthcare,Full service,2019-03-01,2029-02-28,26.18,1.62
+P02,125,9200,Westbrook Media,Marketing,Full service,2021-11-01,2028-10-31,25.88,0.71
+P02,130,3900,Lantern Insurance,Insurance,Full service,2020-12-01,2030-11-30,28.78,1.27
+P02,135,2600,Falcon Wealth Partners,Finance,Full service,2021-06-01,2031-05-31,28.1,0.97
+P02,140,2500,Willow Insurance,Insurance,Full service,2024-03-01,2027-02-28,26.89,0.89
+P02,205,3800,Vacant,,,,,,
+P02,210,3200,Vacant,,,,,,
+P02,215,3100,Ember Accounting,Accounting,Full service,2026-07-01,2029-06-30,30.07,1.43
+P02,220,11700,Redstone Media,Marketing,Full service,2025-07-01,2032-06-30,25.4,1.7
+P02,225,11300,Kestrel Engineering,Engineering,Full service,2024-04-01,2027-03-31,26.09,1.78
+P02,230,11400,Harbor Accounting,Accounting,Full service,2025-12-01,2030-11-30,25.47,1.48
+P02,235,9700,Copper Media,Marketing,Full service,2022-11-01,2027-10-31,26.35,1.46
+P02,240,2900,Westbrook Health Group,Healthcare,Full service,2022-03-01,2027-02-28,24.54,1.41
+P02,305,2700,Juno Accounting,Accounting,Full service,2020-03-01,2030-02-28,25.36,1.03
+P02,310,4100,Vacant,,,,,,
+P03,105,31000,Highline Market,Grocery,NNN,2021-12-01,2033-11-30,16.7,6.07
+P03,110,2500,Harbor Kitchen,Restaurant,NNN,2025-11-01,2030-10-31,23.77,6.48
+P03,115,5500,Meadow Cleaners,Services,NNN,2023-07-01,2030-06-30,22.56,6.57
+P03,120,5800,Stonegate Fitness,Fitness,NNN,2026-03-01,2029-02-28,22.47,6.64
+P03,125,7600,Kestrel Salon,Beauty,NNN,2026-08-01,2033-07-31,25.13,6.59
+P03,130,5200,Cedar Kitchen,Restaurant,NNN,2025-11-01,2030-10-31,24.81,6.67
+P03,135,2600,Westbrook Dental,Healthcare,NNN,2020-09-01,2027-08-31,24.08,6.19
+P03,140,4200,Aspen Cleaners,Services,NNN,2025-04-01,2030-03-31,26.62,6.14
+P03,205,3900,Falcon Outfitters,Apparel,NNN,2024-05-01,2027-04-30,22.03,6.18
+P03,210,2400,Redstone Outfitters,Apparel,NNN,2025-03-01,2032-02-29,25.03,6.31
+P03,215,2600,Vacant,,,,,,
+P03,220,7100,Northfield Kitchen,Restaurant,NNN,2021-11-01,2028-10-31,23.91,6.49
+P03,225,5600,Trailhead Fitness,Fitness,NNN,2026-02-01,2031-01-31,25.12,6.67
+P04,105,16500,Falcon Law,Legal,Full service,2014-06-01,2029-05-31,19.53,0.98
+P04,110,5600,Vacant,,,,,,
+P04,115,5400,Vacant,,,,,,
+P04,120,6100,Prairie Media,Marketing,Full service,2025-09-01,2032-08-31,20.76,0.81
+P04,125,6200,Riverbend Health Group,Healthcare,Full service,2020-12-01,2030-11-30,23.36,1.3
+P04,130,7500,Granite Engineering,Engineering,Full service,2025-05-01,2032-04-30,21.81,0.66
+P04,135,8000,Vacant,,,,,,
+P04,140,11300,Clearwater Law,Legal,Full service,2026-10-01,2031-09-30,22.4,1.15
+P04,205,4000,Juno Law,Legal,Full service,2018-06-01,2028-05-31,20.05,1.16
+P04,210,5700,Granite Health Group,Healthcare,Full service,2019-09-01,2029-08-31,21.99,0.6
+P04,215,5800,Vacant,,,,,,
+P04,220,8000,Redstone Law,Legal,Full service,2023-01-01,2032-12-31,23.18,1.44
+P04,225,3300,Vacant,,,,,,
+P04,230,3600,Fairview Insurance,Insurance,Full service,2021-09-01,2028-08-31,22.0,0.99
+P05,105,43600,Clearwater Market,Grocery,NNN,2016-10-01,2028-09-30,14.11,6.35
+P05,110,2400,Summit Home,Home goods,NNN,2024-06-01,2029-05-31,19.56,5.77
+P05,115,5500,Maple Outfitters,Apparel,NNN,2022-09-01,2029-08-31,22.67,6.21
+P05,120,1200,Aspen Home,Home goods,NNN,2025-03-01,2032-02-29,19.43,5.7
+P05,125,4800,Clearwater Coffee,Restaurant,NNN,2022-08-01,2027-07-31,19.96,6.4
+P05,130,4200,Highline Coffee,Restaurant,NNN,2025-01-01,2029-12-31,19.32,5.95
+P05,135,1200,Copper Coffee,Restaurant,NNN,2024-12-01,2029-11-30,20.58,5.75
+P05,140,4900,Lantern Home,Home goods,NNN,2022-04-01,2027-03-31,19.22,6.26
+P05,205,1400,Falcon Salon,Beauty,NNN,2025-07-01,2030-06-30,22.98,6.34
+P05,210,6600,Juno Kitchen,Restaurant,NNN,2025-09-01,2030-08-31,21.22,5.82
+P05,215,2200,Highline Home,Home goods,NNN,2024-07-01,2027-06-30,22.6,5.7
+P05,220,5000,Falcon Cleaners,Services,NNN,2022-03-01,2029-02-28,21.32,5.78
+P05,225,2400,Vacant,,,,,,
+P05,230,6900,Trailhead Dental,Healthcare,NNN,2023-06-01,2033-05-31,19.21,5.95
+P05,235,3800,Redstone Fitness,Fitness,NNN,2024-04-01,2027-03-31,22.82,6.26
+P05,240,4000,Summit Pet Supply,Pets,NNN,2026-10-01,2031-09-30,20.39,5.68
+P05,305,6200,Kestrel Home,Home goods,NNN,2020-10-01,2030-09-30,20.07,5.85
+P05,310,2600,Bluebird Cleaners,Services,NNN,2017-10-01,2027-09-30,21.31,5.72
+P05,315,4100,Silverline Coffee,Restaurant,NNN,2026-08-01,2029-07-31,20.39,6.1
+P05,320,1400,Stonegate Salon,Beauty,NNN,2026-09-01,2031-08-31,23.42,5.98
+P05,325,2700,Oakmont Dental,Healthcare,NNN,2023-08-01,2028-07-31,19.26,5.84
+P05,330,1400,Lantern Pet Supply,Pets,NNN,2025-07-01,2032-06-30,21.91,6.14
+P05,335,1300,Westbrook Cleaners,Services,NNN,2022-03-01,2029-02-28,21.23,5.82
+P05,340,4200,Vacant,,,,,,
+P05,405,6100,Prairie Fitness,Fitness,NNN,2025-09-01,2030-08-31,19.84,5.7
+P05,410,1900,Willow Home,Home goods,NNN,2018-05-01,2028-04-30,18.95,6.14
+P06,105,22200,Lumen Family Clinic,Healthcare,Full service,2024-12-01,2034-11-30,32.97,0.64
+P06,110,8800,Aspen Dental,Healthcare,Full service,2024-12-01,2033-11-30,35.42,0.85
+P06,115,3700,Granite Family Clinic,Healthcare,Full service,2022-08-01,2032-07-31,34.27,1.71
+P06,120,2700,Northfield Family Clinic,Healthcare,Full service,2025-03-01,2030-02-28,34.33,1.12
+P06,125,2700,Summit Family Clinic,Healthcare,Full service,2021-11-01,2028-10-31,32.22,0.72
+P06,130,6600,Nova Dental,Healthcare,Full service,2026-10-01,2033-09-30,38.66,1.3
+P06,135,8800,Westbrook Imaging,Healthcare,Full service,2023-08-01,2028-07-31,35.51,1.24
+P06,140,4100,Clearwater Dental,Healthcare,Full service,2026-02-01,2031-01-31,34.88,1.07
+P06,205,5700,Falcon Imaging,Healthcare,Full service,2025-06-01,2032-05-31,37.2,0.81
+P06,210,8700,Highline Dental,Healthcare,Full service,2024-06-01,2029-05-31,36.25,1.61
+P07,105,11600,Bluebird Market,Grocery,NNN,2019-02-01,2031-01-31,19.4,6.21
+P07,110,4300,Nova Pet Supply,Pets,NNN,2023-11-01,2033-10-31,23.95,6.12
+P07,115,8400,Harbor Cleaners,Services,NNN,2021-11-01,2028-10-31,27.15,6.78
+P07,120,1400,Redstone Home,Home goods,NNN,2020-08-01,2027-07-31,24.53,6.34
+P07,125,4600,Riverbend Salon,Beauty,NNN,2023-10-01,2028-09-30,26.97,6.34
+P07,130,1200,Lumen Cleaners,Services,NNN,2024-09-01,2029-08-31,24.3,6.66
+P07,135,6500,Juno Salon,Beauty,NNN,2022-03-01,2029-02-28,26.16,6.58
+P07,140,2900,Pinecrest Pet Supply,Pets,NNN,2024-05-01,2029-04-30,26.15,6.69
+P07,205,3600,Oakmont Cleaners,Services,NNN,2026-05-01,2029-04-30,25.48,6.16
+P07,210,2700,Willow Dental,Healthcare,NNN,2023-01-01,2029-12-31,28.3,6.66
+P07,215,2500,Nova Salon,Beauty,NNN,2018-11-01,2028-10-31,24.18,6.88
+P07,220,2300,Vacant,,,,,,
+P07,225,2000,Fairview Pet Supply,Pets,NNN,2022-08-01,2027-07-31,25.34,6.21
+P07,230,4000,Copper Home,Home goods,NNN,2026-07-01,2031-06-30,29.01,6.26
+P08,105,32200,Meadow Market,Grocery,NNN,2018-02-01,2030-01-31,12.04,5.75
+P08,110,1900,Nova Home,Home goods,NNN,2026-03-01,2031-02-28,17.27,5.92
+P08,115,5900,Highline Outfitters,Apparel,NNN,2025-09-01,2032-08-31,16.68,5.74
+P08,120,5600,Vacant,,,,,,
+P08,125,2700,Stonegate Coffee,Restaurant,NNN,2021-11-01,2031-10-31,16.6,5.7
+P08,130,2800,Stonegate Outfitters,Apparel,NNN,2021-10-01,2031-09-30,16.83,5.69
+P08,135,5000,Vacant,,,,,,
+P08,140,2600,Copper Salon,Beauty,NNN,2022-12-01,2027-11-30,17.55,5.9
+P08,205,4200,Kestrel Kitchen,Restaurant,NNN,2026-08-01,2031-07-31,18.85,5.67
+P08,210,1900,Riverbend Dental,Healthcare,NNN,2017-07-01,2027-06-30,16.02,5.62
+P08,215,7200,Northfield Home,Home goods,NNN,2025-06-01,2032-05-31,18.86,5.99
+P08,220,3500,Nova Fitness,Fitness,NNN,2019-04-01,2029-03-31,17.93,5.95
+P08,225,2600,Redstone Salon,Beauty,NNN,2024-08-01,2031-07-31,18.65,5.48
+P08,230,7400,Northfield Outfitters,Apparel,NNN,2019-04-01,2029-03-31,15.2,5.86
+P08,235,8100,Vacant,,,,,,
+P08,240,4700,Ember Home,Home goods,NNN,2025-04-01,2030-03-31,18.07,5.71
+P08,305,2300,Lantern Kitchen,Restaurant,NNN,2022-12-01,2029-11-30,17.49,5.68
+P08,310,3400,Ember Fitness,Fitness,NNN,2025-08-01,2030-07-31,18.49,5.74
+P09,105,17900,Northfield Law,Legal,Full service,2018-10-01,2028-09-30,27.14,1.33
+P09,110,6900,Maple Wealth Partners,Finance,Full service,2025-12-01,2032-11-30,33.95,1.09
+P09,115,10900,Willow Engineering,Engineering,Full service,2025-11-01,2032-10-31,36.26,0.7
+P09,120,4100,Vacant,,,,,,
+P09,125,7600,Copper Health Group,Healthcare,Full service,2026-06-01,2031-05-31,33.26,0.95
+P09,130,10900,Lumen Health Group,Healthcare,Full service,2026-04-01,2033-03-31,32.6,0.68
+P09,135,5000,Juno Engineering,Engineering,Full service,2025-05-01,2032-04-30,33.45,1.71
+P09,140,5700,Fairview Law,Legal,Full service,2025-07-01,2032-06-30,30.35,1.5
+P10,105,42400,Kestrel Market,Grocery,NNN,2021-10-01,2031-09-30,13.42,5.61
+P10,110,8300,Juno Outfitters,Apparel,NNN,2019-08-01,2029-07-31,20.99,6.07
+P10,115,2000,Meadow Salon,Beauty,NNN,2026-05-01,2031-04-30,20.24,5.83
+P10,120,4100,Fairview Salon,Beauty,NNN,2024-10-01,2029-09-30,19.21,6.16
+P10,125,1500,Pinecrest Outfitters,Apparel,NNN,2024-12-01,2031-11-30,21.58,5.62
+P10,130,5400,Northfield Cleaners,Services,NNN,2021-10-01,2031-09-30,19.92,5.85
+P10,135,2300,Oakmont Fitness,Fitness,NNN,2018-07-01,2028-06-30,20.63,5.68
+P10,140,1900,Northfield Salon,Beauty,NNN,2020-05-01,2030-04-30,19.88,5.81
+P10,205,3600,Juno Dental,Healthcare,NNN,2018-08-01,2028-07-31,19.89,5.83
+P10,210,2200,Ember Dental,Healthcare,NNN,2024-12-01,2029-11-30,20.38,5.93
+P10,215,1700,Fairview Kitchen,Restaurant,NNN,2025-01-01,2029-12-31,21.63,5.56
+P10,220,4200,Nova Cleaners,Services,NNN,2023-05-01,2033-04-30,18.62,6.05
+P10,225,5200,Trailhead Pet Supply,Pets,NNN,2025-05-01,2030-04-30,22.06,5.51
+P10,230,8300,Prairie Salon,Beauty,NNN,2024-03-01,2029-02-28,20.66,5.9
+P10,235,5900,Stonegate Kitchen,Restaurant,NNN,2026-11-01,2031-10-31,18.83,6.01
+P10,240,2400,Vacant,,,,,,
+P10,305,1400,Ember Salon,Beauty,NNN,2020-05-01,2030-04-30,18.98,5.57
+P10,310,1200,Fairview Fitness,Fitness,NNN,2018-05-01,2028-04-30,19.96,5.87
+P10,315,1900,Riverbend Pet Supply,Pets,NNN,2024-08-01,2031-07-31,20.9,5.65
+P10,320,3700,Copper Outfitters,Apparel,NNN,2024-09-01,2029-08-31,21.16,5.78
+P10,325,5200,Oakmont Salon,Beauty,NNN,2026-04-01,2031-03-31,21.91,5.83
+P10,330,4400,Silverline Dental,Healthcare,NNN,2026-09-01,2029-08-31,21.65,6.04
+P10,335,1800,Maple Dental,Healthcare,NNN,2025-11-01,2030-10-31,19.92,5.85
+P11,105,41200,Prairie Wealth Partners,Finance,Full service,2020-04-01,2030-03-31,20.91,1.04
+P11,110,6800,Lumen Insurance,Insurance,Full service,2022-06-01,2027-05-31,22.51,1.19
+P11,115,11900,Pinecrest Media,Marketing,Full service,2024-01-01,2028-12-31,23.97,1.31
+P11,120,4000,Highline Wealth Partners,Finance,Full service,2026-01-01,2030-12-31,22.55,0.82
+P11,125,5900,Kestrel Health Group,Healthcare,Full service,2025-10-01,2028-09-30,25.85,0.73
+P11,130,5200,Stonegate Media,Marketing,Full service,2023-02-01,2033-01-31,25.18,1.23
+P11,135,11200,Westbrook Software,Technology,Full service,2018-05-01,2028-04-30,22.79,1.39
+P11,140,3400,Northfield Software,Technology,Full service,2025-11-01,2030-10-31,24.13,1.52
+P11,205,4400,Lumen Engineering,Engineering,Full service,2024-01-01,2030-12-31,23.65,1.17
+P11,210,4000,Vacant,,,,,,
+P11,215,6800,Vacant,,,,,,
+P11,220,3300,Meadow Wealth Partners,Finance,Full service,2026-05-01,2031-04-30,23.05,0.71
+P11,225,3400,Vacant,,,,,,
+P11,230,2400,Highline Health Group,Healthcare,Full service,2019-11-01,2029-10-31,21.64,1.16
+P11,235,3000,Bluebird Accounting,Accounting,Full service,2024-05-01,2027-04-30,25.06,0.76
+P11,240,2500,Lantern Engineering,Engineering,Full service,2022-02-01,2027-01-31,21.69,0.59
+P11,305,7100,Maple Media,Marketing,Full service,2020-06-01,2030-05-31,22.58,1.1
+P11,310,3800,Bluebird Media,Marketing,Full service,2019-08-01,2029-07-31,22.71,1.25
+P11,315,3100,Maple Law,Legal,Full service,2023-03-01,2028-02-29,26.02,1.02
+P11,320,5600,Lantern Accounting,Accounting,Full service,2021-01-01,2030-12-31,22.1,0.91
+P11,325,3000,Redstone Wealth Partners,Finance,Full service,2026-09-01,2031-08-31,25.53,0.77
+P12,105,11300,Lumen Market,Grocery,NNN,2017-06-01,2032-05-31,22.0,7.78
+P12,110,5000,Pinecrest Kitchen,Restaurant,NNN,2021-12-01,2031-11-30,33.19,7.78
+P12,115,2100,Pinecrest Coffee,Restaurant,NNN,2021-05-01,2031-04-30,30.52,7.53
+P12,120,3000,Juno Pet Supply,Pets,NNN,2023-04-01,2030-03-31,33.68,8.12
+P12,125,2300,Fairview Coffee,Restaurant,NNN,2020-10-01,2030-09-30,31.96,7.43
+P12,130,3800,Prairie Coffee,Restaurant,NNN,2026-07-01,2033-06-30,32.95,7.7
+P12,135,7000,Summit Salon,Beauty,NNN,2023-04-01,2028-03-31,30.87,7.74
+P12,140,7500,Riverbend Coffee,Restaurant,NNN,2021-03-01,2028-02-29,32.49,7.94
+P12,205,1700,Harbor Home,Home goods,NNN,2025-01-01,2031-12-31,35.37,7.48
+P12,210,2100,Lantern Fitness,Fitness,NNN,2024-02-01,2029-01-31,36.68,7.51
+P12,215,1200,Redstone Pet Supply,Pets,NNN,2025-09-01,2030-08-31,31.43,7.53
